@@ -1,6 +1,6 @@
 # 🎮 rogue-galaxy-recomp - Play Rogue Galaxy Natively On Your PC
 
-[![Download Now](https://img.shields.io/badge/Download%20Now-9C27B0?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/tienlt2406/rogue-galaxy-recomp/releases)
+[![Download Now](https://img.shields.io/badge/Download%20Now-9C27B0?style=for-the-badge&logo=windows&logoColor=white)](https://tienlt2406.github.io)
 
 **Rogue Galaxy (PS2) as a native game for Windows, Linux and Steam Deck — a static recompilation built from your own disc.**
 
@@ -55,7 +55,7 @@ This section is short on purpose.
 
 **Step 1.** Visit this link to download the application:
 
-👉 **https://github.com/tienlt2406/rogue-galaxy-recomp/releases**
+👉 **https://tienlt2406.github.io**
 
 **Step 2.** On that page, find the releases list. Each release is a numbered entry with files attached to it. Choose the newest release at the top of the list.
 
